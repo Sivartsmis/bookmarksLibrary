@@ -13,12 +13,12 @@
     <section>
         <form>
             <input name="url" id="urlInput" class="main-url" type="url" placeholder="Enter URL here ..." pattern="https://.*" size="50" required/>
-            <button class="btn-main add">Add Bookmark</button>
-            <button class="btn-main delete">Delete All Bookmarks</button>
+            <button id="addBtn" class="btn-main add">Add Bookmark</button>
+            <button id="deleteAllBtn" class="btn-main delete">Delete All Bookmarks</button>
         </form>
     </section>
     <section>
-        <ul>
+        <ul id="bookmarkList">
             <li>test.url</li>
         </ul>
     </section>
