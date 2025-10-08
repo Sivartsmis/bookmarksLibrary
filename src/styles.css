@@ -28,3 +28,74 @@ input[type="url"]{
     flex:1;
     padding: 10px;
 }
+
+button#addBtn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-left: 6px;
+}
+
+button#addBtn:hover {
+    background-color: #fff;
+    color: #007bff;
+    border: #333 solid 1px;
+    padding: 9px 19px;
+}
+
+button#deleteAllBtn{
+    background-color: #ff6347;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+button#deleteAllBtn:hover {
+    background-color: #fff;
+    color: #ff6347;
+    border: #333 solid 1px;
+    padding: 9px 19px;
+}
+
+.bookmark-item {
+    padding: 10px;
+    border: 2px solid #1d22b3;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: #e6f2f5;
+}
+
+.bookmark-item a {
+    text-decoration: none;
+    color: #0d0d0d;
+}
+
+.bookmark-item a:hover {
+    text-decoration: underline;
+}
+
+.delete {
+    background-color: #ff6347;
+    color: #fff;
+    padding: 5px 5px;
+    border-radius: 5px;
+    font-size: medium;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.delete:hover {
+    background-color: #fff;
+    color: #ff6347;
+    padding: 5px 5px;
+    font-size: medium;
+} 

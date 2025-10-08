@@ -3,6 +3,7 @@ const addBookmarkButton = document.getElementById("addBtn");
 const deleteAllButton = document.getElementById("deleteAllBtn");
 const bookmarkList = document.getElementById("bookmarkList");
 
+
 const invalidURLErrorMessage = "Please enter a valid URL (http:// or https://).";
 
 //URL tester to ensure valid format
@@ -40,6 +41,9 @@ deleteAllButton.addEventListener("click", () => {
         bookmarkList.removeChild(bookmarkList.firstChild)
     }
 });
+
+//event listener to select all text in the input when clicked into
+urlInput.addEventListener('focus', () => urlInput.select());
 
 //event listener for the edit button. works for individual links in the library
 const addEditBookmarkListener = (bookmarkItem) => {
