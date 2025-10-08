@@ -99,3 +99,73 @@ button#deleteAllBtn:hover {
     padding: 5px 5px;
     font-size: medium;
 } 
+
+.edit {
+    background-color: #6947ff;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: medium;
+    cursor: pointer;
+}
+
+
+.edit:hover {
+    background-color: #fff;
+    color: #6947ff;
+    padding: 5px 15px;
+    font-size: medium;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: rgb(40, 130, 189);
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 10px;
+    }
+
+    .bookmark-form {
+        flex-direction: column;
+    }
+
+    input[type="url"],
+    button#addBookmark,
+    button#deleteAll {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 345px) {
+    main {
+        padding: 10px;
+    }
+
+    .bookmark-form {
+        flex-direction: column;
+    }
+
+    input[type="url"],
+    button#addBookmark,
+    button#deleteAll {
+        margin-left: 0;
+    }
+}
